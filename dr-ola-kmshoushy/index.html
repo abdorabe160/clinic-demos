@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>عيادة د. علا الكمشوشي — سيدي جابر، الإسكندرية</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans Arabic',system-ui,-apple-system,Segoe UI,Tahoma,sans-serif;
+ background:var(--bg);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+img,svg{display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;
+ padding:13px 22px;font:inherit;font-weight:700;cursor:pointer;transition:.18s}
+.btn-p{background:var(--accent);color:#fff}
+.btn-p:hover{background:var(--accent2)}
+.btn-o{background:#fff;color:var(--accent);border:1.5px solid var(--line)}
+.btn-o:hover{border-color:var(--accent)}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px}
+
+:root{--accent:#a8386f;--accent2:#7d2751;--soft:#fbeaf2;--ink:#12232e;--muted:#5b7280;--line:#e3ebef;--bg:#f7fafb}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:17px}
+.logo{width:40px;height:40px;border-radius:12px;background:var(--soft);color:var(--accent);
+ display:grid;place-items:center;flex:none}
+.nav nav{display:flex;gap:22px;font-size:15px;color:var(--muted)}
+.nav nav a:hover{color:var(--accent)}
+.nav .tel{font-weight:700;color:var(--accent);direction:ltr}
+.hero{padding:52px 0 44px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--accent2);
+ font-size:13.5px;font-weight:700;padding:7px 14px;border-radius:999px;margin-bottom:18px}
+h1{font-size:40px;line-height:1.35;letter-spacing:-.5px;font-weight:800}
+h1 span{color:var(--accent)}
+.lead{color:var(--muted);font-size:16.5px;margin-top:14px;max-width:46ch}
+.facts{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
+.fact b{display:block;font-size:20px;color:var(--accent)}
+.fact span{font-size:13px;color:var(--muted)}
+.book{padding:22px}
+.book h2{font-size:19px;margin-bottom:4px}
+.book p.sub{font-size:13.5px;color:var(--muted);margin-bottom:16px}
+.slots{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.slot{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;
+ font:inherit;font-size:13.5px;font-weight:700;color:var(--accent);cursor:pointer}
+.slot.sel{background:var(--accent);color:#fff;border-color:var(--accent)}
+.field{margin-bottom:11px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;padding:11px 13px;border:1.5px solid var(--line);
+ border-radius:11px;font:inherit;font-size:14.5px;background:#fff;color:var(--ink)}
+.field input:focus,.field select:focus{outline:0;border-color:var(--accent)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.book .btn-p{width:100%;justify-content:center;margin-top:6px}
+.ok{display:none;text-align:center;padding:18px 6px}
+.ok.show{display:block}
+.ok .code{font-size:26px;font-weight:800;color:var(--accent);direction:ltr;letter-spacing:1px}
+section{padding:52px 0}
+.sec-head{max-width:60ch;margin-bottom:26px}
+.sec-head h2{font-size:29px;letter-spacing:-.3px}
+.sec-head p{color:var(--muted);margin-top:8px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc{padding:20px}
+.svc .ic{width:42px;height:42px;border-radius:12px;background:var(--soft);color:var(--accent);
+ display:grid;place-items:center;margin-bottom:12px}
+.svc h3{font-size:16.5px;margin-bottom:5px}
+.svc p{font-size:14px;color:var(--muted)}
+.why{background:var(--soft)}
+.why .card{background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.info{padding:24px}
+.info h3{font-size:18px;margin-bottom:12px}
+.info ul{list-style:none;display:grid;gap:11px}
+.info li{display:flex;gap:10px;font-size:14.5px;color:var(--muted)}
+.info li b{color:var(--ink);font-weight:700}
+.info li .ic{color:var(--accent);flex:none;margin-top:4px}
+.doc{display:flex;gap:14px;align-items:center;justify-content:center;text-align:right}
+.avatar{width:62px;height:62px;border-radius:50%;background:var(--soft);color:var(--accent);
+ display:grid;place-items:center;flex:none}
+.cta{text-align:center;padding:46px 20px}
+.cta h2{font-size:26px;margin-bottom:10px}
+.cta p{color:var(--muted);margin-bottom:20px}
+footer{background:#0f1e26;color:#b9c7cf;padding:34px 0;font-size:13.5px}
+footer .fin{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff}
+@media(max-width:860px){
+ .hero-grid,.two,.grid3{grid-template-columns:1fr}
+ .hero-grid{gap:26px}
+ h1{font-size:29px}
+ .nav nav{display:none}
+ section{padding:38px 0}
+ .book{padding:18px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand"><div class="logo"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div><span>عيادة د. علا الكمشوشي</span></div>
+  <nav><a href="#services">الخدمات</a><a href="#book">احجز</a><a href="#clinic">العيادة</a><a href="dashboard.html">لوحة العيادة</a></nav>
+  <a class="tel" href="tel:01118289899">01118289899</a>
+</div></header>
+
+<div class="wrap hero"><div class="hero-grid">
+  <div>
+    <div class="pill">جلدية · سيدي جابر، الإسكندرية</div>
+    <h1>بشرة وشعر بخطة علاج تبدأ من التشخيص<br><span>في عيادة د. علا الكمشوشي</span></h1>
+    <p class="lead">احجز موعدك أونلاين في أقل من دقيقة، من غير مكالمات ولا انتظار. الموعد يظهر في لوحة العيادة على طول.</p>
+    <div class="facts">
+      <div class="fact"><b>٢٤ ساعة</b><span>حجز أونلاين</span></div>
+      <div class="fact"><b>٦ خدمات</b><span>تحت سقف واحد</span></div>
+      <div class="fact"><b>تذكير</b><span>قبل الميعاد</span></div>
+    </div>
+    <div style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap">
+      <a class="btn btn-p" href="#book">احجز موعد</a>
+      <a class="btn btn-o" href="https://wa.me/21118289899" target="_blank" rel="noopener">كلّمنا واتساب</a>
+    </div>
+  </div>
+
+  <div class="card book" id="book">
+    <div id="formWrap">
+      <h2>أقرب مواعيد متاحة</h2>
+      <p class="sub">النهاردة — اختار الوقت اللي يناسبك</p>
+      <div class="slots"><button class="slot" type="button" data-t="١١:٠٠ ص">١١:٠٠ ص</button>
+<button class="slot sel" type="button" data-t="١٢:٣٠ م">١٢:٣٠ م</button>
+<button class="slot" type="button" data-t="٢:٠٠ م">٢:٠٠ م</button>
+<button class="slot" type="button" data-t="٤:٣٠ م">٤:٣٠ م</button>
+<button class="slot" type="button" data-t="٦:٠٠ م">٦:٠٠ م</button>
+<button class="slot" type="button" data-t="٧:٣٠ م">٧:٣٠ م</button></div>
+      <form id="bf">
+        <div class="field"><label for="n">الاسم</label><input id="n" required placeholder="اسم المريض"></div>
+        <div class="row2">
+          <div class="field"><label for="p">الموبايل</label><input id="p" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+          <div class="field"><label for="d">التاريخ</label><input id="d" type="date" required></div>
+        </div>
+        <div class="field"><label for="s">الخدمة</label><select id="s"><option value="كشف الجلد والشعر">كشف الجلد والشعر</option>
+<option value="علاج حب الشباب">علاج حب الشباب</option>
+<option value="التصبغات والليزر">التصبغات والليزر</option>
+<option value="جلسات نضارة">جلسات نضارة</option>
+<option value="علاج تساقط الشعر">علاج تساقط الشعر</option>
+<option value="الأمراض الجلدية المزمنة">الأمراض الجلدية المزمنة</option></select></div>
+        <input type="hidden" id="t" value="١٢:٣٠ م">
+        <button class="btn btn-p" type="submit">تأكيد الحجز</button>
+      </form>
+    </div>
+    <div class="ok" id="ok">
+      <div style="font-size:34px;margin-bottom:6px">✓</div>
+      <h2>تم الحجز</h2>
+      <p class="sub">كود الحجز</p>
+      <div class="code" id="okCode">CL-1001</div>
+      <p class="sub" style="margin-top:10px">الحجز ظهر في لوحة العيادة، وهيتقال عليه تذكير قبل الميعاد.</p>
+      <a class="btn btn-o" href="dashboard.html" style="margin-top:14px">شوف لوحة العيادة</a>
+    </div>
+  </div>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <div class="sec-head"><h2>خدمات جلدية</h2><p>كل اللي محتاجه في مكان واحد، بحجز مسبق ومتابعة.</p></div>
+  <div class="grid3"><div class="card svc"><div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div><h3>كشف الجلد والشعر</h3><p>تقييم طبي للحالة قبل وصف أي علاج.</p></div>
+<div class="card svc"><div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div><h3>علاج حب الشباب</h3><p>خطة علاج ومتابعة للآثار والتصبغات.</p></div>
+<div class="card svc"><div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div><h3>التصبغات والليزر</h3><p>جلسات ليزر وتقشير حسب نوع البشرة.</p></div>
+<div class="card svc"><div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div><h3>جلسات نضارة</h3><p>تنظيف وتنعيم وتوحيد لون البشرة.</p></div>
+<div class="card svc"><div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div><h3>علاج تساقط الشعر</h3><p>تشخيص سبب التساقط وخطة علاج ومتابعة.</p></div>
+<div class="card svc"><div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div><h3>الأمراض الجلدية المزمنة</h3><p>الإكزيما والصدفية والحساسية بمتابعة مستمرة.</p></div></div>
+</div></section>
+
+<section class="why"><div class="wrap">
+  <div class="sec-head"><h2>ليه تحجز أونلاين؟</h2><p>نفس الحجز اللي بيتعمل بالتليفون، بس من غير ما تستنى حد يرد.</p></div>
+  <div class="grid3">
+    <div class="card svc"><div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div><h3>حجز ٢٤ ساعة</h3><p>احجز في أي وقت من موبايلك، والموعد يوصل للعيادة على طول.</p></div>
+    <div class="card svc"><div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div><h3>تذكير قبل الميعاد</h3><p>رسالة تذكير قبل الموعد، عشان مفيش موعد يضيع.</p></div>
+    <div class="card svc"><div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div><h3>ملف مريض كامل</h3><p>زياراتك وملاحظات الدكتور ووصفات العلاج في مكان واحد.</p></div>
+  </div>
+</div></section>
+
+<section id="clinic"><div class="wrap two">
+  <div class="card info">
+    <h3>العيادة</h3>
+    <ul>
+      <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-4.6-6.5-9.5a6.5 6.5 0 0 1 13 0C18.5 16.4 12 21 12 21z"/><circle cx="12" cy="11" r="2.3"/></svg><div><b>العنوان</b><br>٩٨ طريق الحرية، سيدي جابر</div></li>
+      <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg><div><b>الموبايل</b><br><span style="direction:ltr;display:inline-block">01118289899</span></div></li>
+      <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg><div><b>المواعيد</b><br>يوميًا من ١١ ص لـ ٩ م، الجمعة ٢ لـ ٨ م</div></li>
+    </ul>
+  </div>
+  <div class="card info">
+    <h3>الطبيب</h3>
+    <div class="doc">
+      <div class="avatar"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v12M6 12h12"/></svg></div>
+      <div><div style="font-weight:800;font-size:17px">د. علا عبد العال الكمشوشي</div>
+      <div style="color:var(--muted);font-size:14px">أخصائية الجلدية</div></div>
+    </div>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="card cta">
+  <h2>احجز موعدك في عيادة د. علا الكمشوشي</h2>
+  <p>سيدي جابر، الإسكندرية — الحجز أونلاين أو على 01118289899</p>
+  <a class="btn btn-p" href="#book">احجز دلوقتي</a>
+</div></div>
+
+<footer><div class="wrap fin">
+  <div>عيادة د. علا الكمشوشي — سيدي جابر، الإسكندرية</div>
+  <div>تصميم وتطوير: عبدالرحمن محمد · <a href="tel:01030152633">01030152633</a></div>
+</div></footer>
+
+<script>
+(function(){
+ var KEY='cd_dr-ola-kmshoushy_appts';
+ var state={slots:document.querySelectorAll('.slot'),t:document.getElementById('t')};
+ state.slots.forEach(function(b){b.addEventListener('click',function(){
+   state.slots.forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');state.t.value=b.dataset.t;
+ })});
+ var d=document.getElementById('d');
+ var t=new Date();var iso=t.toISOString().slice(0,10);d.value=iso;d.min=iso;
+ document.getElementById('bf').addEventListener('submit',function(e){
+   e.preventDefault();
+   var list=[];try{list=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(_){list=[]}
+   var n=document.getElementById('n').value.trim(),p=document.getElementById('p').value.trim(),
+       s=document.getElementById('s').value,dt=d.value,tt=state.t.value;
+   var code='CL-'+(1000+list.length+1);
+   list.push({code:code,name:n,phone:p,service:s,date:dt,time:tt,status:'new',created:Date.now()});
+   localStorage.setItem(KEY,JSON.stringify(list));
+   document.getElementById('okCode').textContent=code;
+   document.getElementById('formWrap').style.display='none';
+   document.getElementById('ok').classList.add('show');
+ });
+})();
+</script>
+</body>
+</html>
